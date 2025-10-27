@@ -99,11 +99,5 @@ PRJ_CRUD_SPRING_BOOT/
 - **PDF**: Genera un documento PDF con tabla de cursos
 - **Excel**: Genera un archivo .xlsx con estilos y formato
 
-## 👤 Autor
 
-**Gustavo Marko**
-
-## 📄 Licencia
-
-Este proyecto es de uso educativo.
 
