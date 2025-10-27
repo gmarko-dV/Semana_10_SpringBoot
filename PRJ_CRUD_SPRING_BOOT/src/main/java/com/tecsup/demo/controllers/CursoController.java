@@ -73,10 +73,10 @@ public class CursoController {
     }
 
     // 6. Exportar (PDF/XLS)
-    @GetMapping(value = "/ver")
+    @GetMapping(value = "/ver", produces = {"application/pdf", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"})
     public String ver(Model model) {
         model.addAttribute("cursos", cursoService.listar());
-        model.addAttribute("titulo", "Lista de Cursos"); // Título para la vista de exportación
-        return "ver";
+        model.addAttribute("titulo", "Lista de Cursos");
+        return "curso/ver";
     }
 }
